@@ -29,8 +29,8 @@
 
 | 프로젝트 | 한 일 | 코드 | 글 |
 |---|---|---|---|
-| OHT 열화 예측 | TCN 구현, 상태 분류, 대시보드. 학회 논문집 등재 | [Final_Version_for_the_Spring_Conference](https://github.com/kwonminseok242/Final_Version_for_the_Spring_Conference) | [블로그](https://kwonminseok242.github.io/project/oht-sensor.html) |
-| 스테이블코인 리스크 Agent | 주제 제안, 로컬 체인·백엔드. KOSCOM 2025 대상 | [dancom_coin_final](https://github.com/kwonminseok242/dancom_coin_final), [대상작](https://github.com/dancom-MCP-AI-Agent/final_koscom_ai_agent_public) | [블로그](https://kwonminseok242.github.io/project/stable-coin.html) |
+| OHT 열화 예측 | TCN 구현, 상태 분류, 대시보드. 학회 논문집 등재 | [Competitions/oht-spring-conference](https://github.com/kwonminseok242/Competitions/tree/main/oht-spring-conference) | [블로그](https://kwonminseok242.github.io/project/oht-sensor.html) |
+| 스테이블코인 리스크 Agent | 주제 제안, 로컬 체인·백엔드. KOSCOM 2025 대상 | [Competitions/koscom-stablecoin](https://github.com/kwonminseok242/Competitions/tree/main/koscom-stablecoin), [대상작](https://github.com/dancom-MCP-AI-Agent/final_koscom_ai_agent_public) | [블로그](https://kwonminseok242.github.io/project/stable-coin.html) |
 | 톡뱅킹 | 송금 에이전트, 중복 이체 방지 | [Woori-Talk-Banking](https://github.com/FISA-One-Voice/Woori-Talk-Banking) | [블로그](https://kwonminseok242.github.io/project/talk-banking.html) |
 | PrismView | 지표 검증과 차트 도구 | [prismview-collector](https://github.com/PrismView/prismview-collector) | [블로그](https://kwonminseok242.github.io/project/prismview.html) |
 | Mini-Projects | 쿠팡 연말결산, 우리FISA 실습 | [Mini-Projects](https://github.com/kwonminseok242/Mini-Projects) | |
